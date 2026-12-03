@@ -11,7 +11,7 @@ related projects; each project lives in its own repository with its own instruct
 | Collection | What's in it |
 | --- | --- |
 | **[Mac Apps](https://github.com/EnderNoch/Mac-Apps)** | Small Mac apps that each do one thing and look like part of macOS 26/27: [Screen Light](https://github.com/EnderNoch/Screen-Light), [Timer](https://github.com/EnderNoch/Timer), [Flashcards from File](https://github.com/EnderNoch/Flashcards-from-File), [Lid Sound](https://github.com/EnderNoch/Lid-Sound), [Menu Bar Calendar](https://github.com/EnderNoch/Menu-Bar-Calendar) |
-| **[Minecraft Projects](https://github.com/EnderNoch/Minecraft-Projects)** | Minecraft mods and resource packs for Java Edition 26.3, also all the mods in one as EnderNoch's Mods: [Centered Loading Bar](https://github.com/EnderNoch/Centered-Loading-Bar), [Hotbar Numbers](https://github.com/EnderNoch/Hotbar-Numbers), [Options Icon](https://github.com/EnderNoch/Options-Icon), [Random Teleport](https://github.com/EnderNoch/Random-Teleport), [Monocraft Font](https://github.com/EnderNoch/Monocraft-Font), [Bedrock Breaking Animation](https://github.com/EnderNoch/Bedrock-Breaking-Animation) |
+| **[Minecraft Projects](https://github.com/EnderNoch/Minecraft-Projects)** | Minecraft mods and resource packs for Java Edition 26.3, also all the mods in one as EnderNoch's Mods: [Centered Loading Bar](https://github.com/EnderNoch/Centered-Loading-Bar), [Hotbar Numbers](https://github.com/EnderNoch/Hotbar-Numbers), [Options Icon](https://github.com/EnderNoch/Options-Icon), [Pack Tree](https://github.com/EnderNoch/Pack-Tree), [Random Teleport](https://github.com/EnderNoch/Random-Teleport), [Monocraft Font](https://github.com/EnderNoch/Monocraft-Font), [Bedrock Breaking Animation](https://github.com/EnderNoch/Bedrock-Breaking-Animation) |
 
 ## Other projects
 
@@ -31,7 +31,7 @@ Each project has its own license, see its repository.
 
 ## Po polsku
 
-Wszystko, co robi EnderNoch (Atypical Maker), w jednym miejscu: aplikacje na Maca, mody
+Wszystko, co robi [EnderNoch](https://github.com/EnderNoch) (Atypical Maker), w jednym miejscu: aplikacje na Maca, mody
 i paczki zasobów do Minecrafta, skrypty i małe strony. Kolekcje zbierają powiązane projekty,
 a każdy projekt ma własne repozytorium z własną instrukcją.
 
@@ -40,7 +40,7 @@ a każdy projekt ma własne repozytorium z własną instrukcją.
 | Kolekcja | Co w niej jest |
 | --- | --- |
 | **[Mac Apps](https://github.com/EnderNoch/Mac-Apps)** | Małe aplikacje na Maca, każda robi jedną rzecz i wygląda jak część macOS 26/27: [Światło ekranu](https://github.com/EnderNoch/Screen-Light), [Minutnik](https://github.com/EnderNoch/Timer), [Fiszki z pliku](https://github.com/EnderNoch/Flashcards-from-File), [Dźwięk klapy](https://github.com/EnderNoch/Lid-Sound), [Kalendarz na pasku menu](https://github.com/EnderNoch/Menu-Bar-Calendar) |
-| **[Minecraft Projects](https://github.com/EnderNoch/Minecraft-Projects)** | Mody i paczki zasobów do Minecraft Java Edition 26.3, też wszystkie mody w jednym jako EnderNoch's Mods: [Centered Loading Bar](https://github.com/EnderNoch/Centered-Loading-Bar), [Hotbar Numbers](https://github.com/EnderNoch/Hotbar-Numbers), [Options Icon](https://github.com/EnderNoch/Options-Icon), [Random Teleport](https://github.com/EnderNoch/Random-Teleport), [Monocraft Font](https://github.com/EnderNoch/Monocraft-Font), [Bedrock Breaking Animation](https://github.com/EnderNoch/Bedrock-Breaking-Animation) |
+| **[Minecraft Projects](https://github.com/EnderNoch/Minecraft-Projects)** | Mody i paczki zasobów do Minecraft Java Edition 26.3, też wszystkie mody w jednym jako EnderNoch's Mods: [Centered Loading Bar](https://github.com/EnderNoch/Centered-Loading-Bar), [Hotbar Numbers](https://github.com/EnderNoch/Hotbar-Numbers), [Options Icon](https://github.com/EnderNoch/Options-Icon), [Pack Tree](https://github.com/EnderNoch/Pack-Tree), [Random Teleport](https://github.com/EnderNoch/Random-Teleport), [Monocraft Font](https://github.com/EnderNoch/Monocraft-Font), [Bedrock Breaking Animation](https://github.com/EnderNoch/Bedrock-Breaking-Animation) |
 
 ### Inne projekty
 
@@ -52,4 +52,6 @@ a każdy projekt ma własne repozytorium z własną instrukcją.
 | **[fiszki-z-pliku](https://github.com/EnderNoch/fiszki-z-pliku)** | Zamienia fiszki z pliku na stronę HTML (internetowy poprzednik Fiszek z pliku). [Otwórz](https://endernoch.github.io/fiszki-z-pliku/) |
 | **[endernoch.github.io](https://github.com/EnderNoch/endernoch.github.io)** | Strona [endernoch.github.io](https://endernoch.github.io/) |
 
-Licencja: każdy projekt ma własną, opisaną w jego repozytorium.
+### Licencja
+
+Każdy projekt ma własną licencję, opisaną w jego repozytorium.
