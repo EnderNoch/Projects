@@ -4,7 +4,7 @@ Everything [EnderNoch](https://github.com/EnderNoch) (Atypical Maker) makes, in 
 Mac apps, Minecraft mods and resource packs, scripts and small web pages. Collections group
 related projects; each project lives in its own repository with its own instructions.
 
-*[Po polsku niżej.](#po-polsku)*
+*[Po polsku niżej.](#user-content-po-polsku)*
 
 ## Collections
 
