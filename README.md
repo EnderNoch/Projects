@@ -33,6 +33,8 @@ Each project has its own license, see its repository.
 
 ## Po polsku
 
+*[In English above.](#user-content-projects)*
+
 Wszystko, co robi [EnderNoch](https://github.com/EnderNoch) (Atypical Maker), w jednym miejscu: aplikacje na Maca, mody
 i paczki zasobów do Minecrafta, skrypty i małe strony. Kolekcje zbierają powiązane projekty,
 a każdy projekt ma własne repozytorium z własną instrukcją.
